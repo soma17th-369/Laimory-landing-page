@@ -64,4 +64,25 @@ const { title } = Astro.props;
   .doc-body img { max-width: 100%; height: auto; border-radius: .5rem; }
   .doc-body hr { margin: 2rem 0; border: 0; border-top: 1px solid var(--lm-outline-2); }
   .doc-body strong { font-weight: 700; }
+
+  /* 공지 본문에서 <a class="doc-button">으로 쓰는 큰 버튼. 손가락으로 누르기 쉽게 폭을 꽉 채웁니다. */
+  .doc-body a.doc-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 3.25rem;
+    margin: 1.5rem 0;
+    padding: .875rem 1.25rem;
+    border-radius: .875rem;
+    background: var(--lm-navy);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .doc-body a.doc-button:active { background: var(--lm-navy-deep); }
 </style>

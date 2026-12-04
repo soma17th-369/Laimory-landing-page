@@ -6,14 +6,14 @@ date: 2026-12-04
 라이모리를 더 좋게 만들기 위해 사용 경험 설문을 진행해요.
 2027년 2월 28일까지 약 3분이면 끝나는 설문에 참여하시면 **20크레딧**을 무료로 드려요.
 
-[설문 참여하러 가기](https://docs.google.com/forms/d/e/1FAIpQLScBC3KxpJ_AP2vNyXvg36GQF0N9IXIoNCP09Do7abxLaVzsgA/viewform)
+<a class="doc-button" href="https://docs.google.com/forms/d/e/1FAIpQLScBC3KxpJ_AP2vNyXvg36GQF0N9IXIoNCP09Do7abxLaVzsgA/viewform">설문 참여하러 가기</a>
 
 ## 이벤트 내용
 
 - **기간**: 2026년 12월 4일(금) ~ 2027년 2월 28일(일)
 - **대상**: 라이모리 회원
 - **혜택**: 20크레딧, 약 2,500원 상당 (타임라인 생성 1회에 1크레딧)
-- **참여 방법**: 위 링크에서 설문을 끝까지 작성해 제출해 주세요. 약 3분 걸려요.
+- **참여 방법**: 위 버튼을 눌러 설문을 끝까지 작성해 제출해 주세요. 약 3분 걸려요.
 - **지급 방법**: 설문을 마친 날로부터 1일 안에 계정으로 지급돼요. 앱에서 바로 확인할 수 있어요.
 - **사용 기간**: 지급일로부터 60일
 
